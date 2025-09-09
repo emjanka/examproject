@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="flexvibe/images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <title>Front page | FlexVibe</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="topnav">
+  <a href="#home" class="active">Logo</a>
+  <div id="myLinks">
+    <a href="#news">News</a>
+    <a href="#contact">Contact</a>
+    <a href="#about">About</a>
+  </div>
+  <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+    <i class="fa fa-bars"></i>
+  </a>
+</div>
+    <header class="header">
+        <h1 class="logo">FlexVibe</h1>
+    </header>
+    <main>
+        <section class="hero">
+            <picture>
+                <source media="(min-width: 768px)" srcset="images/hero-large.jpg">
+                <img src="images/hero-small.jpg" alt="Younf people having fun" class="hero-image">
+            </picture>
+            <div class="hero-text">
+                <h2>Welcome to FlexVibe</h2>
+                <p>Discover your style, your vibe, your tribe. Built for the bold and curious.</p>
+                <button class="cta-button">Join now</button>
+            </div>
+        </section>
+        <section class="features">
+            <div class="feature-card">
+            <h4>&#128293; Trending</h4>
+            <p> Stay ahead woth the latest drops and styles curated for you</p>
+            </div>
+            <div class="feature-card">
+                <h4>&#127911; Music</h4>
+                <p>Playlists that match your mood and keep you moving</p>
+            </div>
+            <div class="feature-card">
+                <h4>&#127918; Gaming</h4>
+                <p>Level up with community challenges and exclusive content</p>
+            </div>
+        </section>
+        <footer class="footer">
+            <svg class="wave" viewBox="0 0 1440 340" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#ff6f61" d="M0,160L80,165.3C160,171,320,181,480,165.3C640,149,800,107,960,101.3C1120,96,1280,128,1360,144L1440,160L1440,160L1440,340L0,340Z"></path>
+                <text x="50%" y="80%" text-anchor="middle" fill="white" class="wave-text">
+                    &copy; 2025 FlexVibe. All rights reserved.
+                </text>
+            </svg>
+        </footer>
+    </main>
+    <script>function myFunction() {
+  var x = document.getElementById("myLinks");
+  if (x.style.display === "block") {
+    x.style.display = "none";
+  } else {
+    x.style.display = "block";
+  }
+}</script>
+</body>
+</html>
